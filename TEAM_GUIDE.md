@@ -7,7 +7,7 @@ Dataset: Test Cricket Matches Dataset 1877–2024 (Kaggle, bhuvaneshprasad). Raw
 
 1. Clone the repo and open the folder in VS Code.
 2. Install packages: `pip install pandas numpy matplotlib plotly kaleido nbformat ipykernel jupyter`
-3. Open `notebooks/match_lookup.ipynb`, choose your Python kernel, and run it top to bottom. It must create `data/match_lookup.csv` with **2,537 rows**. If you get 2,537, your setup works.
+3. Open `notebooks/match_lookup.ipynb`, choose your Python kernel, and run it top to bottom. It must create `dataset/data/match_lookup.csv` with **2,537 rows**. If you get 2,537, your setup works.
 
 ## 2. Who owns what
 
@@ -33,9 +33,9 @@ Rules for joining tables:
 - Join tables on **`Match ID`** (no orphans, every match is in every table).
 - Join players on **`player_id`** (not `player_object_id`).
 - **Never join on player names** (74 names are shared by different players).
-- Batting, bowling, FOW and partnership tables have **no date**. Get it by merging with `data/match_lookup.csv` on `Match ID`:
+- Batting, bowling, FOW and partnership tables have **no date**. Get it by merging with `dataset/data/match_lookup.csv` on `Match ID`:
   ```python
-  lookup = pd.read_csv('../data/match_lookup.csv', parse_dates=['start_date'])
+  lookup = pd.read_csv('../dataset/data/match_lookup.csv', parse_dates=['start_date'])
   df = df.merge(lookup[['Match ID', 'year', 'decade']], on='Match ID', how='left')
   ```
 - Never change `Match ID` or `player_id` values.
@@ -49,7 +49,7 @@ Rules for joining tables:
 4. **Exploratory analysis**: charts. After each chart a markdown cell with: *What this shows / Findings (exact numbers) / Why it matters*.
 5. **Top 3 insights**: finding + number + real-world meaning.
 6. **2 final polished charts**: the title states the finding.
-7. **Save the cleaned table** to `data/cleaned/<table>_clean.csv`.
+7. **Save the cleaned table** to `dataset/cleaned/<table>_clean.csv`.
 
 Start every notebook with:
 ```python
@@ -74,7 +74,7 @@ setup_style()
 
 ## 6. Git: how not to break each other's work
 
-- Work **only in your own notebook** (and your own files in `data/cleaned/` and `figures/`).
+- Work **only in your own notebook** (and your own files in `dataset/cleaned/` and `figures/`).
 - Do not edit `style.py` or `match_lookup.ipynb`. If you need a change, message Kaif.
 - Before you start: `git pull`. When you finish something: `git add <your files>`, `git commit -m "short message"`, `git push`.
 - If git shows a conflict, stop and message Kaif. Do not delete anything.

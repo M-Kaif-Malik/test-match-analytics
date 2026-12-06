@@ -40,8 +40,9 @@ import pandas as pd
 # --------------------------------------------------------------------------------------
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 FIG_DIR = PROJECT_DIR / "figures"
-DATA_DIR = PROJECT_DIR / "data"
-CLEAN_DIR = DATA_DIR / "dataset" / "cleaned"
+DATA_DIR = PROJECT_DIR / "dataset" / "data"      # holds match_lookup.csv
+CLEAN_DIR = PROJECT_DIR / "dataset" / "cleaned"
+LOOKUP_CSV = DATA_DIR / "match_lookup.csv"
 RAW_DIR = PROJECT_DIR / "dataset" / "raw"
 
 # --------------------------------------------------------------------------------------
