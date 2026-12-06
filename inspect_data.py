@@ -17,7 +17,7 @@ from io import StringIO
 import numpy as np
 import pandas as pd
 
-DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Datasets")
+DATA_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dataset")
 pd.set_option("display.width", 200)
 pd.set_option("display.max_columns", 60)
 pd.set_option("display.max_colwidth", 40)
