@@ -2,6 +2,6 @@
 __pycache__/
 .ipynb_checkpoints/
 *.zip
-Datasets/zip/
+dataset/zip/
 
 CLAUDE.md
