@@ -201,19 +201,28 @@ def save_chart(fig, name, html=True):
     name should follow the convention '<table>_XX_name', e.g. 'batting_01_strike_rate'.
     Returns the list of saved paths.
     """
-    FIG_DIR.mkdir(parents=True, exist_ok=True)
+    path_stem = Path(name)
+    if path_stem.parent == Path("."):
+        folder = {
+            "batting": "Batting_EDA", "bowling": "Bowling_EDA", "matches": "Matches_EDA",
+            "players": "PLayers_EDA", "fow": "FOW_Partnership_EDA", "partnership": "FOW_Partnership_EDA",
+        }.get(path_stem.name.split("_", 1)[0])
+        if folder:
+            path_stem = Path(folder) / path_stem
+    path_stem = FIG_DIR / path_stem
+    path_stem.parent.mkdir(parents=True, exist_ok=True)
     saved = []
     if hasattr(fig, "savefig"):                         # matplotlib
-        path = FIG_DIR / f"{name}.png"
+        path = path_stem.with_suffix(".png")
         fig.savefig(path)
         saved.append(path)
     elif hasattr(fig, "write_html"):                    # plotly
         if html:
-            path = FIG_DIR / f"{name}.html"
+            path = path_stem.with_suffix(".html")
             fig.write_html(path, include_plotlyjs="cdn")
             saved.append(path)
         try:
-            path = FIG_DIR / f"{name}.png"
+            path = path_stem.with_suffix(".png")
             fig.write_image(path, width=1100, height=600, scale=2)
             saved.append(path)
         except Exception as e:                          # kaleido missing / no browser
