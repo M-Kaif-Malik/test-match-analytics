@@ -1,0 +1,71 @@
+team,site,matches,wins,losses,draws,ties,wins_pct,draws_pct,losses_pct,definition
+Afghanistan,Away,4,1,3,0,0,25,0,75,Venue country
+Afghanistan,Neutral,5,2,3,0,0,40,0,60,Venue country
+Australia,Away,407,147,126,133,1,36.117936,32.678133,30.958231,Venue country
+Australia,Home,445,259,102,83,1,58.202247,18.651685,22.921348,Venue country
+Australia,Neutral,14,8,4,2,0,57.142857,14.285714,28.571429,Venue country
+Bangladesh,Away,65,6,55,4,0,9.2307692,6.1538462,84.615385,Venue country
+Bangladesh,Home,77,13,50,14,0,16.883117,18.181818,64.935065,Venue country
+England,Away,517,159,190,168,0,30.754352,32.495164,36.750484,Venue country
+England,Home,546,233,129,184,0,42.673993,33.699634,23.626374,Venue country
+England,Neutral,8,0,5,3,0,0,37.5,62.5,Venue country
+ICC World XI,Away,1,0,1,0,0,0,0,100,Venue country
+India,Away,287,60,121,106,0,20.905923,36.933798,42.160279,Venue country
+India,Home,289,118,55,115,1,40.83045,39.792388,19.031142,Venue country
+India,Neutral,3,0,2,1,0,0,33.333333,66.666667,Venue country
+Ireland,Away,5,0,5,0,0,0,0,100,Venue country
+Ireland,Home,1,0,1,0,0,0,0,100,Venue country
+Ireland,Neutral,2,1,1,0,0,50,0,50,Venue country
+New Zealand,Away,229,36,114,79,0,15.720524,34.497817,49.781659,Venue country
+New Zealand,Home,232,75,69,88,0,32.327586,37.931034,29.741379,Venue country
+New Zealand,Neutral,9,4,2,3,0,44.444444,33.333333,22.222222,Venue country
+Pakistan,Away,253,69,104,80,0,27.272727,31.620553,41.106719,Venue country
+Pakistan,Home,157,59,25,73,0,37.579618,46.496815,15.923567,Venue country
+Pakistan,Neutral,46,20,13,13,0,43.478261,28.26087,28.26087,Venue country
+South Africa,Away,207,60,81,66,0,28.985507,31.884058,39.130435,Venue country
+South Africa,Home,250,117,77,56,0,46.8,22.4,30.8,Venue country
+South Africa,Neutral,7,1,3,3,0,14.285714,42.857143,42.857143,Venue country
+Sri Lanka,Away,151,31,73,47,0,20.529801,31.125828,48.344371,Venue country
+Sri Lanka,Home,156,69,45,42,0,44.230769,26.923077,28.846154,Venue country
+Sri Lanka,Neutral,9,3,3,3,0,33.333333,33.333333,33.333333,Venue country
+West Indies,Away,305,87,136,81,1,28.52459,26.557377,44.590164,Venue country
+West Indies,Home,263,94,69,100,0,35.741445,38.022814,26.235741,Venue country
+West Indies,Neutral,7,2,5,0,0,28.571429,0,71.428571,Venue country
+Zimbabwe,Away,50,3,37,10,0,6,20,74,Venue country
+Zimbabwe,Home,65,9,37,19,0,13.846154,29.230769,56.923077,Venue country
+Zimbabwe,Neutral,2,1,1,0,0,50,0,50,Venue country
+Afghanistan,Away,4,1,3,0,0,25,0,75,Pakistan UAE designated home
+Afghanistan,Neutral,5,2,3,0,0,40,0,60,Pakistan UAE designated home
+Australia,Away,413,149,129,134,1,36.077482,32.445521,31.234867,Pakistan UAE designated home
+Australia,Home,445,259,102,83,1,58.202247,18.651685,22.921348,Pakistan UAE designated home
+Australia,Neutral,8,6,1,1,0,75,12.5,12.5,Pakistan UAE designated home
+Bangladesh,Away,65,6,55,4,0,9.2307692,6.1538462,84.615385,Pakistan UAE designated home
+Bangladesh,Home,77,13,50,14,0,16.883117,18.181818,64.935065,Pakistan UAE designated home
+England,Away,523,159,195,169,0,30.40153,32.313576,37.284895,Pakistan UAE designated home
+England,Home,546,233,129,184,0,42.673993,33.699634,23.626374,Pakistan UAE designated home
+England,Neutral,2,0,0,2,0,0,100,0,Pakistan UAE designated home
+ICC World XI,Away,1,0,1,0,0,0,0,100,Pakistan UAE designated home
+India,Away,287,60,121,106,0,20.905923,36.933798,42.160279,Pakistan UAE designated home
+India,Home,289,118,55,115,1,40.83045,39.792388,19.031142,Pakistan UAE designated home
+India,Neutral,3,0,2,1,0,0,33.333333,66.666667,Pakistan UAE designated home
+Ireland,Away,5,0,5,0,0,0,0,100,Pakistan UAE designated home
+Ireland,Home,1,0,1,0,0,0,0,100,Pakistan UAE designated home
+Ireland,Neutral,2,1,1,0,0,50,0,50,Pakistan UAE designated home
+New Zealand,Away,235,39,116,80,0,16.595745,34.042553,49.361702,Pakistan UAE designated home
+New Zealand,Home,232,75,69,88,0,32.327586,37.931034,29.741379,Pakistan UAE designated home
+New Zealand,Neutral,3,1,0,2,0,33.333333,66.666667,0,Pakistan UAE designated home
+Pakistan,Away,253,69,104,80,0,27.272727,31.620553,41.106719,Pakistan UAE designated home
+Pakistan,Home,192,76,35,81,0,39.583333,42.1875,18.229167,Pakistan UAE designated home
+Pakistan,Neutral,11,3,3,5,0,27.272727,45.454545,27.272727,Pakistan UAE designated home
+South Africa,Away,211,61,82,68,0,28.909953,32.227488,38.862559,Pakistan UAE designated home
+South Africa,Home,250,117,77,56,0,46.8,22.4,30.8,Pakistan UAE designated home
+South Africa,Neutral,3,0,2,1,0,0,33.333333,66.666667,Pakistan UAE designated home
+Sri Lanka,Away,159,34,75,50,0,21.383648,31.446541,47.169811,Pakistan UAE designated home
+Sri Lanka,Home,156,69,45,42,0,44.230769,26.923077,28.846154,Pakistan UAE designated home
+Sri Lanka,Neutral,1,0,1,0,0,0,0,100,Pakistan UAE designated home
+West Indies,Away,310,88,140,81,1,28.387097,26.129032,45.16129,Pakistan UAE designated home
+West Indies,Home,263,94,69,100,0,35.741445,38.022814,26.235741,Pakistan UAE designated home
+West Indies,Neutral,2,1,1,0,0,50,0,50,Pakistan UAE designated home
+Zimbabwe,Away,50,3,37,10,0,6,20,74,Pakistan UAE designated home
+Zimbabwe,Home,65,9,37,19,0,13.846154,29.230769,56.923077,Pakistan UAE designated home
+Zimbabwe,Neutral,2,1,1,0,0,50,0,50,Pakistan UAE designated home

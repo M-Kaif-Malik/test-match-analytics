@@ -1,0 +1,17 @@
+measure,count
+Matches,2537
+Team innings,9232
+Verified FOW innings,9202
+FOW innings held out,30
+Retired-not-out entries excluded,145
+Batting innings with a DNB listed before a batter,136
+Team official scores match batter runs plus extras,9217
+Team official scores match partnership runs,8512
+Non-positive or missing fourth-innings targets,1
+Official team scores without batting innings,0
+Terminal all-out FOW discrepancies,11
+Unlinked FOW innings,19
+Partnership totals disagree with known official score,720
+Partnership or official totals missing,0
+Verified innings eligible for five-wicket collapse,8052
+Verified innings eligible for four-wicket collapse,8314

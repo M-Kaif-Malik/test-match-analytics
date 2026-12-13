@@ -1,0 +1,264 @@
+{
+  "checked_utc": "2026-12-13T20:06:21.715424+00:00",
+  "external_http_blocked": true,
+  "charts": [
+    {
+      "file": "figures/Batting_EDA/batting_07_dismissal_mix_by_decade.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 6,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Batting_EDA/batting_07b_dismissal_trends_facets.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 6,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Batting_EDA/batting_10_runs_vs_average_players.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 3,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Batting_EDA/batting_15_scoring_rate_by_team.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 8,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Batting_EDA/batting_19_centuries_timeline.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 5,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Bowling_EDA/bowling_final_02_top_bowlers_interactive.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 2,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/02_early_wickets_and_draws.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 7,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/03_batter_leaderboard.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 12,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 12,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/03_bowler_leaderboard.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 12,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 12,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/07_team_era.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 8,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/09_home_advantage_eda.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 3,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/stage3_a_target_outcomes.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 35,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 7,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/stage3_b_host_styles.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 9,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 3,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/stage3_c_first_leads.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 5,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Integration/stage3_d_team_performance.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 6,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 6,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    },
+    {
+      "file": "figures/Matches_EDA/matches_final_02_team_dominance_interactive.html",
+      "script_sources": [
+        "plotly.min.js"
+      ],
+      "local_assets_present": true,
+      "render": {
+        "traces": 8,
+        "svg": true
+      },
+      "interaction": {
+        "buttons_exercised": 0,
+        "hover_call_completed": true
+      },
+      "status": "passed"
+    }
+  ],
+  "pngs_verified": 67,
+  "status": "passed"
+}

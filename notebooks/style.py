@@ -219,7 +219,7 @@ def save_chart(fig, name, html=True):
     elif hasattr(fig, "write_html"):                    # plotly
         if html:
             path = path_stem.with_suffix(".html")
-            fig.write_html(path, include_plotlyjs="cdn")
+            fig.write_html(path, include_plotlyjs="directory")
             saved.append(path)
         try:
             path = path_stem.with_suffix(".png")

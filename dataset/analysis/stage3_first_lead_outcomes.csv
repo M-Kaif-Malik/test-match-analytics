@@ -1,0 +1,36 @@
+era,lead_band,outcome,count,n,pct
+All eras,≤−200,Win,7,767,0.9126466753585397
+All eras,≤−200,Loss,630,767,82.13820078226858
+All eras,≤−200,Draw,130,767,16.949152542372882
+All eras,≤−200,Tie,0,767,0.0
+All eras,≤−200,Exceptional,0,767,0.0
+All eras,−199 to −100,Win,47,718,6.545961002785515
+All eras,−199 to −100,Loss,440,718,61.28133704735376
+All eras,−199 to −100,Draw,230,718,32.033426183844014
+All eras,−199 to −100,Tie,1,718,0.1392757660167131
+All eras,−199 to −100,Exceptional,0,718,0.0
+All eras,−99 to −1,Win,211,963,21.910695742471443
+All eras,−99 to −1,Loss,406,963,42.15991692627207
+All eras,−99 to −1,Draw,345,963,35.82554517133956
+All eras,−99 to −1,Tie,1,963,0.10384215991692627
+All eras,−99 to −1,Exceptional,0,963,0.0
+All eras,Level,Win,4,16,25.0
+All eras,Level,Loss,4,16,25.0
+All eras,Level,Draw,8,16,50.0
+All eras,Level,Tie,0,16,0.0
+All eras,Level,Exceptional,0,16,0.0
+All eras,1–99,Win,406,963,42.15991692627207
+All eras,1–99,Loss,211,963,21.910695742471443
+All eras,1–99,Draw,345,963,35.82554517133956
+All eras,1–99,Tie,1,963,0.10384215991692627
+All eras,1–99,Exceptional,0,963,0.0
+All eras,100–199,Win,440,718,61.28133704735376
+All eras,100–199,Loss,47,718,6.545961002785515
+All eras,100–199,Draw,230,718,32.033426183844014
+All eras,100–199,Tie,1,718,0.1392757660167131
+All eras,100–199,Exceptional,0,718,0.0
+All eras,≥200,Win,630,767,82.13820078226858
+All eras,≥200,Loss,7,767,0.9126466753585397
+All eras,≥200,Draw,130,767,16.949152542372882
+All eras,≥200,Tie,0,767,0.0
+All eras,≥200,Exceptional,0,767,0.0

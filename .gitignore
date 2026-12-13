@@ -1,7 +1,31 @@
-.venv/
-__pycache__/
-.ipynb_checkpoints/
-*.zip
-dataset/zip/
-
+# AI-specific local configuration
+.claude/
 CLAUDE.md
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary logs
+*.log
+
+# Redundant dataset archives
+dataset/zip/
